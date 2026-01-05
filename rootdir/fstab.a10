@@ -1,0 +1,4 @@
+/dev/block/platform/13540000.dwmmc0/by-name/SYSTEM   /system   ext4  ro,barrier=1 wait
+/dev/block/platform/13540000.dwmmc0/by-name/USERDATA /data     ext4  nosuid,nodev,noatime wait,check
+/dev/block/platform/13540000.dwmmc0/by-name/CACHE    /cache    ext4  nosuid,nodev wait
+
