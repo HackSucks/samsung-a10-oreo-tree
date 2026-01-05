@@ -1,0 +1,2 @@
+add_lunch_combo lineage_a10-userdebug
+add_lunch_combo lineage_a10-eng
